@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop stop-color="#ffd8ea"/>
+<stop offset="1" stop-color="#cbb3ff"/>
+</linearGradient>
+</defs>
+<rect width="900" height="600" rx="50" fill="url(#g)"/>
+<circle cx="720" cy="110" r="38" fill="#ffffff" opacity=".35"/>
+<text x="50%" y="48%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="58" font-weight="800" fill="#3b2233">G&amp;F Studio</text>
+<text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" font-family="Arial" font-size="28" font-weight="600" fill="#7e6f7f">Reemplaza esta imagen</text>
+</svg>
